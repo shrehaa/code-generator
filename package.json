@@ -9,6 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@langchain/anthropic": "^0.1.27",
+    "@langchain/core": "^1.1.39",
+    "@langchain/openai": "^1.4.4",
+    "dotenv": "^17.4.2",
     "next": "16.2.3",
     "react": "19.2.4",
     "react-dom": "19.2.4"
